@@ -79,17 +79,14 @@ cd User_Management_Portal
 cd backend
 npm install
 
-# Create your .env file (see Environment Variables below)
-cp .env.example .env   # or manually create backend/.env
-
 # Seed the default admin account
 npm run seed
 
 # Start the dev server
 nodemon server.js
-# or
-npm run dev
 ```
+
+> ⚠️ Create `backend/.env` manually before running — see [Environment Variables](#-environment-variables) below.
 
 ### 3. Setup Frontend
 ```bash
